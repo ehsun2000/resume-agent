@@ -13,7 +13,7 @@ import translate
 
 
 GITHUB_MODELS_BASE_URL = "https://models.inference.ai.azure.com"
-MODEL = "gpt-4o"
+MODEL = "gpt-4o-mini"
 RESUME_PATH = Path(__file__).parent / "resume.json"
 
 
@@ -115,11 +115,10 @@ class ResumeAgent:
         )
         self.resume = load_resume()
         self.system_prompt = build_system_prompt(self.resume)
-        self.history: list = []
         self.usage = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}
 
     def ask(self, user_message: str) -> str:
-        """Send a message and get a response (maintains conversation history)."""
+        """Send a message and get a response (stateless — no history between turns)."""
 
         # step 1: translate input to English if needed
         english_input, original_language = translate.detect_and_translate(user_message, self.client)
@@ -127,19 +126,15 @@ class ResumeAgent:
         # step 2: check cache (against English input for better hit rate)
         cached = cache.find(english_input)
         if cached:
-            self.history.append({"role": "user", "content": english_input})
-            self.history.append({"role": "assistant", "content": cached})
             result = translate.translate_back(cached, original_language, self.client) if original_language else cached
             return f"[cached]\n{result}"
 
-        # step 3: ask LLM (always in English)
-        self.history.append({"role": "user", "content": english_input})
+        # step 3: ask LLM (always in English, system prompt only — no history)
         messages = [
             {"role": "system", "content": self.system_prompt},
-            *self.history,
+            {"role": "user", "content": english_input},
         ]
         answer = run_agentic_loop(self.client, messages, self.resume, self.usage)
-        self.history.append({"role": "assistant", "content": answer})
 
         # step 4: validate + save (English answer)
         if cache.validate(answer, self.resume):
@@ -151,6 +146,3 @@ class ResumeAgent:
 
         return answer
 
-    def reset(self):
-        """Clear conversation history."""
-        self.history = []

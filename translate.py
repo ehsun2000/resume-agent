@@ -24,6 +24,7 @@ def detect_and_translate(text: str, client: OpenAI) -> tuple[str, str | None]:
                     "Detect the language of the user's text. "
                     "If it is already English, return: {\"is_english\": true, \"text\": \"<original text>\", \"language\": \"English\"}. "
                     "If not English, translate to English and return: {\"is_english\": false, \"text\": \"<translated text>\", \"language\": \"<detected language name in English>\"}. "
+                    "IMPORTANT: For Chinese, distinguish between 'Traditional Chinese' and 'Simplified Chinese'. "
                     "Respond with JSON only, no markdown."
                 ),
             },
@@ -46,6 +47,7 @@ def translate_back(text: str, target_language: str, client: OpenAI) -> str:
                 "role": "system",
                 "content": (
                     f"Translate the following English text to {target_language}. "
+                    "If the target language is Chinese, ALWAYS use Traditional Chinese (繁體中文), never Simplified Chinese. "
                     "Preserve formatting and tone. Return only the translated text, nothing else."
                 ),
             },
