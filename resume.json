@@ -1,0 +1,96 @@
+{
+  "name": "Charles Zheng",
+  "title": "Senior Software Engineer",
+  "email": "zhengehsun@gmail.com",
+  "phone": "+886 976 156 215",
+  "location": "Taipei, Taiwan",
+  "linkedin": "linkedin.com/in/Charles-Zheng",
+  "github": "github.com/ehsun2000",
+  "summary": "Full stack engineer with 2+ years of experience modernizing enterprise Java systems and delivering high-impact backend solutions across banking, government, and healthcare sectors. Proven track record of driving technology upgrades, database migrations, and performance optimizations that reduce costs and improve system reliability. Native Mandarin Chinese speaker with working English proficiency (B1-B2).",
+  "skills": {
+    "languages": ["Java", "JavaScript", "TypeScript", "SQL"],
+    "frameworks": ["Spring Boot", "Spring", "Struts2", "React", "Node.js"],
+    "infrastructure": ["Docker", "Kubernetes", "Tomcat", "JBoss", "Jenkins", "Git"],
+    "databases": ["MSSQL", "Oracle", "PostgreSQL", "DB2"],
+    "monitoring": ["Grafana", "Prometheus"]
+  },
+  "experience": [
+    {
+      "company": "IMSOFTWARE",
+      "title": "Senior Software Engineer",
+      "location": "Taipei, Taiwan",
+      "start": "2025-04",
+      "end": "present",
+      "tech": ["Java", "JavaScript", "TypeScript", "Spring", "Spring Boot", "Struts", "React", "Node.js", "Tomcat", "JBoss", "MSSQL", "Oracle", "PostgreSQL", "DB2", "Jenkins", "Git", "Docker", "Kubernetes", "Grafana", "Prometheus"],
+      "projects": [
+        {
+          "name": "WebITR Attendance System — Technology Upgrade",
+          "bullets": [
+            "Executed Java runtime upgrade from JDK 8 → JDK 17 and migrated Spring framework 4.0.0 → 6.2.11, enabling long-term security support and modern API compatibility.",
+            "Audited and remediated critical third-party library vulnerabilities (security risk & license compliance), reducing organizational exposure to CVEs."
+          ]
+        },
+        {
+          "name": "Standard Chartered Bank (EOS) — Technology Upgrade",
+          "bullets": [
+            "Upgraded Java environment from JDK 8 → JDK 17 for a banking-grade production system, improving runtime performance and security.",
+            "Migrated Spring framework 4.2.5 → 4.2.9 and modernized front-controller layer from legacy Struts 1.x → Struts2 7.0.3, improving stability and vendor support."
+          ]
+        },
+        {
+          "name": "Cathay Health Management (CX360) — System Migration",
+          "bullets": [
+            "Led legacy-to-modern data migration from Caslite system to CX360, performing field-level mapping, data pre-processing, and logic anomaly resolution to ensure clean, accurate data transfer."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Tradevan",
+      "title": "Full Stack Engineer",
+      "location": "Taipei, Taiwan",
+      "start": "2023-12",
+      "end": "2025-04",
+      "tech": ["Java", "JavaScript", "TypeScript", "Spring", "Spring Boot", "React", "Node.js", "Tomcat", "JBoss", "MSSQL", "Oracle", "PostgreSQL", "DB2", "Jenkins", "Git", "Docker", "Kubernetes"],
+      "projects": [
+        {
+          "name": "111 Government SMS Platform — Database Migration & Optimization",
+          "bullets": [
+            "Engineered end-to-end migration of 10M+ records from SQL Server to DB2, ensuring data integrity and zero downtime across production systems.",
+            "Redesigned core reconciliation logic, eliminating redundant processing workflows and saving NT$240,000/year in operational costs.",
+            "Refactored SMS credit return logic, achieving 10× performance improvement and reducing annual operational spend by NT$60,000.",
+            "Rewrote high-traffic statistical query SQL, delivering 10× query performance boost and improving system responsiveness under peak load."
+          ]
+        },
+        {
+          "name": "Local Tax Online Filing System — System Modernization",
+          "bullets": [
+            "Drove full-stack framework migration from legacy Struts2 through Spring Boot 2.7.18 → 3.3.9, modernizing a mission-critical public tax-filing platform.",
+            "Applied Clean Code principles through comprehensive refactoring, reducing code complexity and cutting knowledge-transfer/onboarding time by 50%+."
+          ]
+        },
+        {
+          "name": "Culture Point System — Automation Feature Development",
+          "bullets": [
+            "Designed and implemented an automated data-archiving scheduler integrating with the National Immigration Agency API, eliminating 96 man-hours/year of manual operational maintenance."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Southern Taiwan University of Science and Technology",
+      "degree": "B.S. Information Management",
+      "start": "2018",
+      "graduation": "2023"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "career_motivation": "I'm looking to move into an English-speaking work environment. Beyond improving my English, I want to use my communication and problem-solving skills across different cultures and collaborate with international teams — not just limit myself to the Asian market. I believe working in a diverse, global environment will help me grow both professionally and personally.",
+  "languages": [
+    { "language": "Chinese (Mandarin)", "level": "Native" },
+    { "language": "English", "level": "B1-B2 (professional reading/writing, conversational)" }
+  ]
+}
